@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Banruo Liu is an MCS student at UIUC who enjoys building reliable software for AI systems and distributed infrastructure.">
+  <meta name="description" content="Banruo Liu is an MCS student at UIUC working on AI systems and distributed infrastructure, joining RadixArk as an MTS in January 2027.">
   <title>Banruo Liu</title>
   <style>
     :root {
@@ -233,6 +233,35 @@
       font-size: 14px;
     }
 
+    .tag {
+      display: inline-block;
+      margin-left: 6px;
+      padding: 1px 7px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: var(--card);
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 500;
+      vertical-align: middle;
+    }
+
+    .pub-links {
+      margin-left: 6px;
+      white-space: nowrap;
+    }
+
+    .compact-list {
+      margin: 8px 0 0;
+      padding-left: 18px;
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    .compact-list li + li {
+      margin-top: 6px;
+    }
+
     footer {
       padding: 24px 0 36px;
       color: var(--muted);
@@ -272,6 +301,8 @@
         <a href="#education">Education</a>
         <a href="#experience">Experience</a>
         <a href="#publications">Publications</a>
+        <a href="#projects">Projects</a>
+        <a href="#service">Service</a>
       </div>
     </nav>
   </header>
@@ -282,8 +313,8 @@
         <h1>Hi, I am Banruo.</h1>
         <p class="chinese-name">劉般若</p>
         <p class="subtitle">
-          MCS student at UIUC who enjoys turning ambitious ideas into reliable software,
-          with a background in AI systems and distributed infrastructure.
+          MCS student at UIUC working on AI systems and distributed infrastructure.
+          Joining <a href="https://www.radixark.com/">RadixArk</a> as an MTS in January 2027.
         </p>
         <div class="button-row">
           <a class="button primary" href="assets/banruo_cv.pdf">View CV</a>
@@ -303,11 +334,10 @@
       <h2>About</h2>
       <p>
         I am a Master of Computer Science student at the University of Illinois Urbana-Champaign, advised by
-        Prof. Fan Lai, and expect to graduate in December 2026. My two years in the Ph.D. program gave me a strong
-        foundation in AI and distributed systems and helped me discover what I enjoy most: hands-on software
-        engineering, building production systems, and turning ideas into reliable tools. I chose the MCS path to
-        focus on this direction, and I am excited to bring both research depth and an engineering mindset to
-        challenging software problems. I received my B.Eng. in Computer Science from Tsinghua University.
+        Prof. Fan Lai, graduating in December 2026. I previously received my B.Eng. in Computer Science from
+        Tsinghua University, advised by Prof. Youyou Lu. My work focuses on AI systems, LLM serving, and
+        distributed infrastructure. I will be joining <a href="https://www.radixark.com/">RadixArk</a> as a
+        Member of Technical Staff (MTS) in January 2027.
       </p>
     </section>
 
@@ -316,8 +346,8 @@
       <div class="grid">
         <div class="item">
           <h3>University of Illinois Urbana-Champaign</h3>
-          <p class="role-meta">Master of Computer Science / Expected Dec. 2026</p>
-          <p>Advisor: Prof. Fan Lai. Built a strong research foundation before choosing the MCS path to focus on hands-on software engineering and production systems.</p>
+          <p class="role-meta">Master of Computer Science / Dec. 2026</p>
+          <p>Advisor: Prof. Fan Lai.</p>
         </div>
         <div class="item">
           <h3>Tsinghua University</h3>
@@ -332,7 +362,7 @@
       <div class="plain-list">
         <div>
           <h3>Microsoft Azure Research</h3>
-          <p class="role-meta">Azure Research, Research Intern, Redmond, WA / May 2026 - Aug. 2026</p>
+          <p class="role-meta">Research Intern, Redmond, WA / May 2026 - Aug. 2026</p>
           <p>
             Characterized production-scale GitHub Copilot agentic coding workloads and identified system
             optimization opportunities for coding agents and their harness.
@@ -340,7 +370,7 @@
         </div>
         <div>
           <h3>Google System Research</h3>
-          <p class="role-meta">System Research Group, Student Researcher, Sunnyvale, CA / May 2025 - May 2026</p>
+          <p class="role-meta">Student Researcher, Sunnyvale, CA / May 2025 - May 2026</p>
           <p>
             Worked on Sage, a systems research project related to agentic AI applications.
           </p>
@@ -353,7 +383,10 @@
       <div class="plain-list publications">
         <div>
           <h3>Agentic Coding in the Wild: Characterizing GitHub Copilot Traces at Production Scale</h3>
-          <p><strong>Preprint.</strong> <strong>Banruo Liu</strong>, Haoran Qiu, Íñigo Goiri, Rodrigo Fonseca, Ricardo Bianchini, Esha Choukse.</p>
+          <p>
+            <strong>Preprint.</strong> <strong>Banruo Liu</strong>, Haoran Qiu, Íñigo Goiri, Rodrigo Fonseca, Ricardo Bianchini, Esha Choukse.
+            <span class="pub-links"><a href="https://arxiv.org/abs/2608.00101">arXiv</a></span>
+          </p>
           <p>Production-scale characterization of agentic coding workloads, revealing key system optimization opportunities for agent serving.</p>
         </div>
         <div>
@@ -363,36 +396,96 @@
         </div>
         <div>
           <h3>Single-agent or Multi-agent Systems? Why Not Both?</h3>
-          <p><strong>In submission.</strong> Mingyan Gao*, Yanzi Li*, <strong>Banruo Liu*</strong>, Yifan Yu, Phillip Wang, Ching-Yu Lin, Fan Lai.</p>
+          <p>
+            <strong>In submission.</strong> Mingyan Gao*, Yanzi Li*, <strong>Banruo Liu*</strong>, Yifan Yu, Phillip Wang, Ching-Yu Lin, Fan Lai.
+            <span class="pub-links"><a href="https://arxiv.org/abs/2505.18286">arXiv</a></span>
+          </p>
           <p>Empirical study of single-agent and multi-agent LLM systems; proposes routing and cascade strategies for cost-quality tradeoffs in agentic applications.</p>
         </div>
         <div>
+          <h3>MCP: From Context Compression to Mining for Efficient RAG-based LLM Serving</h3>
+          <p><strong>ICDM 2026.</strong> Tuan Nguyen, Qiran Hu, <strong>Banruo Liu</strong>, Khoa D. Doan, Kok-Seng Wong, Fan Lai.</p>
+          <p>Efficient LLM context compression with data reuse.</p>
+        </div>
+        <div>
           <h3>Compass: SLO-aware Query Planner for Compound AI Serving at Scale</h3>
-          <p><strong>VLDB 2026.</strong> <strong>Banruo Liu</strong>, Wei-Yu Lin, Minghao Fang, Yihan Jiang, Fan Lai.</p>
+          <p>
+            <strong>VLDB 2026.</strong> <strong>Banruo Liu</strong>, Wei-Yu Lin, Minghao Fang, Yihan Jiang, Fan Lai.
+            <span class="pub-links"><a href="https://arxiv.org/abs/2504.16397">arXiv</a> &middot; <a href="vldb2026/">Poster</a></span>
+          </p>
           <p>SLO-aware query planner for compound AI pipelines; improves service goodput by 2.4-5.1x and reduces deployment cost by 3.8-4.5x.</p>
         </div>
         <div>
           <h3>JITServe: SLO-aware LLM Serving with Imprecise Request Information</h3>
-          <p><strong>NSDI 2026.</strong> Wei Zhang*, Zhiyu Wu*, Yi Mu, Rui Ning, <strong>Banruo Liu</strong>, Nikhil Sarda, Myungjin Lee, Fan Lai.</p>
+          <p>
+            <strong>NSDI 2026.</strong> Wei Zhang*, Zhiyu Wu*, Yi Mu, Rui Ning, <strong>Banruo Liu</strong>, Nikhil Sarda, Myungjin Lee, Fan Lai.
+            <span class="pub-links"><a href="https://www.usenix.org/conference/nsdi26/presentation/zhang-wei">USENIX</a> &middot; <a href="https://arxiv.org/abs/2504.20068">arXiv</a></span>
+          </p>
           <p>LLM serving scheduler for latency-sensitive, deadline-sensitive, and compound requests under response-length and dependency uncertainty.</p>
         </div>
         <div>
           <h3>High-level Programming for Application Networks</h3>
-          <p><strong>NSDI 2025.</strong> Xiangfeng Zhu, Yuyao Wang, <strong>Banruo Liu</strong>, Yongtong Wu, Nikola Bojanic, Jingrong Chen, Gilbert Bernstein, Arvind Krishnamurthy, Sam Kumar, Ratul Mahajan, Danyang Zhuo.</p>
+          <p>
+            <strong>NSDI 2025.</strong> Xiangfeng Zhu, Yuyao Wang, <strong>Banruo Liu</strong>, Yongtong Wu, Nikola Bojanic, Jingrong Chen, Gilbert Bernstein, Arvind Krishnamurthy, Sam Kumar, Ratul Mahajan, Danyang Zhuo.
+            <span class="pub-links"><a href="https://www.usenix.org/conference/nsdi25/presentation/zhu">USENIX</a></span>
+          </p>
           <p>High-level language, compiler, and controller for programmable application networks in microservice systems.</p>
         </div>
         <div>
           <h3>Towards a Flexible and High-Fidelity Approach to Distributed DNN Training Emulation</h3>
-          <p><strong>APSys 2024.</strong> <strong>Banruo Liu</strong>, Mubarak Adetunji Ojewale, Yuhan Ding, Marco Canini.</p>
+          <p>
+            <strong>APSys 2024.</strong> <strong>Banruo Liu</strong>, Mubarak Adetunji Ojewale, Yuhan Ding, Marco Canini.
+            <span class="pub-links"><a href="https://arxiv.org/abs/2405.02969">arXiv</a></span>
+          </p>
           <p>Distributed DNN training emulator that executes real training nodes while emulating networked collective communication.</p>
         </div>
         <div>
           <h3>Application Defined Networks</h3>
-          <p><strong>HotNets 2023.</strong> Xiangfeng Zhu, Weixin Deng, <strong>Banruo Liu</strong>, Jingrong Chen, Yongji Wu, Thomas Anderson, Arvind Krishnamurthy, Ratul Mahajan, Danyang Zhuo.</p>
+          <p>
+            <strong>HotNets 2023.</strong> Xiangfeng Zhu, Weixin Deng, <strong>Banruo Liu</strong>, Jingrong Chen, Yongji Wu, Thomas Anderson, Arvind Krishnamurthy, Ratul Mahajan, Danyang Zhuo.
+            <span class="pub-links"><a href="https://ratul.org/papers/hotnets2023-adn.pdf">PDF</a> &middot; <a href="https://dl.acm.org/doi/10.1145/3626111.3628178">DOI</a></span>
+          </p>
           <p>Position paper on application-defined networking for programmable microservice communication and application-aware network functions.</p>
         </div>
       </div>
       <p class="note">* denotes equal contribution where applicable.</p>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="plain-list">
+        <div>
+          <h3><a href="p-means/">p-means</a> <span class="tag">trolling</span></h3>
+          <p>
+            A trolling side project riffing on e-means and o-means: a GPU k-means trainer for large <em>k</em>
+            with a 2.76&times; geometric mean speedup over e-means across eight H100 datasets using one rule.
+            <span class="pub-links"><a href="p-means/">Write-up</a> &middot; <a href="https://github.com/livingshade/p-means">GitHub</a></span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="service">
+      <h2>Service &amp; Honors</h2>
+      <div class="grid">
+        <div class="item">
+          <h3>Service</h3>
+          <ul class="compact-list">
+            <li>Reviewer, IEEE TPAMI &amp; IEEE TC (2026)</li>
+            <li>Artifact Evaluation Committee, ACM CAIS (2026)</li>
+            <li>Web Chair, CoDAIM @ ASPLOS (2026)</li>
+            <li>Undergraduate TA, Operating Systems, Tsinghua (Spring 2022)</li>
+          </ul>
+        </div>
+        <div class="item">
+          <h3>Honors</h3>
+          <ul class="compact-list">
+            <li>MLSys 2026 &amp; NSDI 2025 Student Travel Grants</li>
+            <li>Outstanding Graduate, Dept. of Computer Science and Technology, Tsinghua University (2024)</li>
+            <li>Chinese National Olympiad in Informatics (NOI), Bronze Medal (2018)</li>
+          </ul>
+        </div>
+      </div>
     </section>
 
   </main>
