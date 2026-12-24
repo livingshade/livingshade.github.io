@@ -203,24 +203,6 @@
       gap: 18px;
     }
 
-    .publications {
-      gap: 22px;
-    }
-
-    .publications div {
-      padding-bottom: 18px;
-      border-bottom: 1px solid var(--line);
-    }
-
-    .publications div:last-child {
-      padding-bottom: 0;
-      border-bottom: 0;
-    }
-
-    .publications p + p {
-      margin-top: 6px;
-    }
-
     .note {
       margin: 18px 0 0;
       color: var(--muted);
@@ -301,7 +283,7 @@
         <a href="#education">Education</a>
         <a href="#experience">Experience</a>
         <a href="#publications">Publications</a>
-        <a href="#projects">Projects</a>
+        <a href="#projects">Open Source</a>
         <a href="#service">Service</a>
       </div>
     </nav>
@@ -332,10 +314,7 @@
     <section id="about">
       <h2>About</h2>
       <p>
-        I am a Master of Computer Science student at the University of Illinois Urbana-Champaign, advised by
-        Prof. Fan Lai, graduating in December 2026. I previously received my B.Eng. in Computer Science from
-        Tsinghua University, advised by Prof. Youyou Lu. My work focuses on AI systems, LLM serving, and
-        distributed infrastructure. I will be joining RadixArk as an MTS in January 2027.
+        I work on LLM serving and distributed systems. I’ll join RadixArk as a Member of Technical Staff in January 2027.
       </p>
     </section>
 
@@ -362,8 +341,7 @@
           <h3>Microsoft Azure Research</h3>
           <p class="role-meta">Research Intern, Redmond, WA / May 2026 - Aug. 2026</p>
           <p>
-            Characterized production-scale GitHub Copilot agentic coding workloads and identified system
-            optimization opportunities for coding agents and their harness.
+            Analyzed production traces from GitHub Copilot coding agents.
           </p>
         </div>
         <div>
@@ -378,19 +356,13 @@
 
     <section id="publications">
       <h2>Publications</h2>
-      <div class="plain-list publications">
+      <div class="plain-list">
         <div>
           <h3>Agentic Coding in the Wild: Characterizing GitHub Copilot Traces at Production Scale</h3>
           <p>
             <strong>Preprint.</strong> <strong>Banruo Liu</strong>, Haoran Qiu, Íñigo Goiri, Rodrigo Fonseca, Ricardo Bianchini, Esha Choukse.
             <span class="pub-links"><a href="https://arxiv.org/abs/2608.00101">arXiv</a></span>
           </p>
-          <p>Production-scale characterization of agentic coding workloads, revealing key system optimization opportunities for agent serving.</p>
-        </div>
-        <div>
-          <h3>Systems for Agentic AI</h3>
-          <p><strong>Research project.</strong> Tony Hong, <strong>Banruo Liu</strong>, et al.</p>
-          <p>Early systems work on agentic AI applications.</p>
         </div>
         <div>
           <h3>Single-agent or Multi-agent Systems? Why Not Both?</h3>
@@ -398,12 +370,10 @@
             <strong>In submission.</strong> Mingyan Gao*, Yanzi Li*, <strong>Banruo Liu*</strong>, Yifan Yu, Phillip Wang, Ching-Yu Lin, Fan Lai.
             <span class="pub-links"><a href="https://arxiv.org/abs/2505.18286">arXiv</a></span>
           </p>
-          <p>Empirical study of single-agent and multi-agent LLM systems; proposes routing and cascade strategies for cost-quality tradeoffs in agentic applications.</p>
         </div>
         <div>
           <h3>MCP: From Context Compression to Mining for Efficient RAG-based LLM Serving</h3>
           <p><strong>ICDM 2026.</strong> Tuan Nguyen, Qiran Hu, <strong>Banruo Liu</strong>, Khoa D. Doan, Kok-Seng Wong, Fan Lai.</p>
-          <p>Efficient LLM context compression with data reuse.</p>
         </div>
         <div>
           <h3>Compass: SLO-aware Query Planner for Compound AI Serving at Scale</h3>
@@ -411,7 +381,6 @@
             <strong>VLDB 2026.</strong> <strong>Banruo Liu</strong>, Wei-Yu Lin, Minghao Fang, Yihan Jiang, Fan Lai.
             <span class="pub-links"><a href="https://arxiv.org/abs/2504.16397">arXiv</a> &middot; <a href="vldb2026/">Poster</a></span>
           </p>
-          <p>SLO-aware query planner for compound AI pipelines; improves service goodput by 2.4-5.1x and reduces deployment cost by 3.8-4.5x.</p>
         </div>
         <div>
           <h3>JITServe: SLO-aware LLM Serving with Imprecise Request Information</h3>
@@ -419,7 +388,6 @@
             <strong>NSDI 2026.</strong> Wei Zhang*, Zhiyu Wu*, Yi Mu, Rui Ning, <strong>Banruo Liu</strong>, Nikhil Sarda, Myungjin Lee, Fan Lai.
             <span class="pub-links"><a href="https://www.usenix.org/conference/nsdi26/presentation/zhang-wei">USENIX</a></span>
           </p>
-          <p>LLM serving scheduler for latency-sensitive, deadline-sensitive, and compound requests under response-length and dependency uncertainty.</p>
         </div>
         <div>
           <h3>High-level Programming for Application Networks</h3>
@@ -427,7 +395,6 @@
             <strong>NSDI 2025.</strong> Xiangfeng Zhu, Yuyao Wang, <strong>Banruo Liu</strong>, Yongtong Wu, Nikola Bojanic, Jingrong Chen, Gilbert Bernstein, Arvind Krishnamurthy, Sam Kumar, Ratul Mahajan, Danyang Zhuo.
             <span class="pub-links"><a href="https://www.usenix.org/conference/nsdi25/presentation/zhu">USENIX</a></span>
           </p>
-          <p>High-level language, compiler, and controller for programmable application networks in microservice systems.</p>
         </div>
         <div>
           <h3>Towards a Flexible and High-Fidelity Approach to Distributed DNN Training Emulation</h3>
@@ -435,7 +402,6 @@
             <strong>APSys 2024.</strong> <strong>Banruo Liu</strong>, Mubarak Adetunji Ojewale, Yuhan Ding, Marco Canini.
             <span class="pub-links"><a href="https://arxiv.org/abs/2405.02969">arXiv</a></span>
           </p>
-          <p>Distributed DNN training emulator that executes real training nodes while emulating networked collective communication.</p>
         </div>
         <div>
           <h3>Application Defined Networks</h3>
@@ -443,38 +409,17 @@
             <strong>HotNets 2023.</strong> Xiangfeng Zhu, Weixin Deng, <strong>Banruo Liu</strong>, Jingrong Chen, Yongji Wu, Thomas Anderson, Arvind Krishnamurthy, Ratul Mahajan, Danyang Zhuo.
             <span class="pub-links"><a href="https://ratul.org/papers/hotnets2023-adn.pdf">PDF</a></span>
           </p>
-          <p>Position paper on application-defined networking for programmable microservice communication and application-aware network functions.</p>
         </div>
       </div>
-      <p class="note">* denotes equal contribution where applicable.</p>
+      <p class="note">* Equal contribution.</p>
     </section>
 
     <section id="projects">
-      <h2>Open Source &amp; Projects</h2>
-      <div class="plain-list">
-        <div>
-          <h3>SGLang <span class="tag">open source</span></h3>
-          <p>
-            Prefill-decode (PD) disaggregation (transport &amp; control plane) and LoRA-aware KV events.
-            <span class="pub-links"><a href="https://github.com/sgl-project/sglang/pulls?q=is%3Apr+author%3Alivingshade">PRs</a></span>
-          </p>
-        </div>
-        <div>
-          <h3>NVIDIA Dynamo <span class="tag">open source</span></h3>
-          <p>
-            SGLang KV-event integration and EAGLE3 speculative decoding.
-            <span class="pub-links"><a href="https://github.com/ai-dynamo/dynamo/pulls?q=is%3Apr+author%3Alivingshade">PRs</a></span>
-          </p>
-        </div>
-        <div>
-          <h3>p-means <span class="tag">trolling</span></h3>
-          <p>
-            A trolling side project riffing on e-means and o-means: a GPU k-means trainer for large <em>k</em>
-            with a 2.76&times; geometric mean speedup over e-means across eight H100 datasets using one rule.
-            <span class="pub-links"><a href="p-means/">Write-up</a> &middot; <a href="https://github.com/livingshade/p-means">GitHub</a></span>
-          </p>
-        </div>
-      </div>
+      <h2>Open Source</h2>
+      <ul class="compact-list">
+        <li><a href="https://github.com/sgl-project/sglang/pulls?q=is%3Apr+author%3Alivingshade">SGLang</a> — Prefill-decode disaggregation and LoRA-aware KV events.</li>
+        <li><a href="https://github.com/ai-dynamo/dynamo/pulls?q=is%3Apr+author%3Alivingshade">NVIDIA Dynamo</a> — SGLang KV-event integration and EAGLE3 speculative decoding.</li>
+      </ul>
     </section>
 
     <section id="service">
